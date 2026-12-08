@@ -1,39 +1,32 @@
-# 🎮 Real_Studio
+# Real_Studio
 
-**Инди-студия, разрабатывающая игры и собственные инструменты.** Наш флагманский проект — 3D-движок **Real_Engine** на Rust с физикой Jolt. Мы делимся процессом разработки открыто — следите за нами в соцсетях.
-
----
-
-## 🚀 Наш главный проект
-
-### 🎮 Real_Engine
-Собственный 3D-движок на Rust с физикой Jolt, вдохновлённый Source Engine. В активной разработке командой Real_Studio.
-
-[![Repo](https://img.shields.io/badge/GitHub-Real__Engine-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Real-Studio-Dev/Real_Engine)
-![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
-![Jolt Physics](https://img.shields.io/badge/Jolt_Physics-FF6C37?style=for-the-badge)
+**Независимая студия, создающая игры и инструменты для них.**  
+Наш флагман — 3D-движок **Real_Engine** на Rust с физикой Jolt.
 
 ---
 
-## 🌐 Наши каналы
+### 🚀 Продукты и проекты
 
-| Канал | Что там |
-|-------|---------|
-| 📱 [**TikTok**](https://tiktok.com/@real_studio_) | Короткие видео-демки движка и разработки |
-| 📺 [**YouTube**](https://www.youtube.com/@Real_Studio_12) | Дневники разработки и туториалы от студии |
-| ✈️ [**Telegram**](https://t.me/Real_Studio_Game) | Новости студии и анонсы |
-| 💬 [**Discord**](https://discord.gg/fZgnsYxZUf) | Сообщество, баг-репорты, обсуждения |
-| 🚀 [**RealSpeak**](https://realspeak.ddns.net/app?invite=P3UQA6HY) | Наша платформа: ранние сборки и закрытые тесты |
+| Проект | Статус | Описание |
+|--------|--------|----------|
+| **[Real_Engine](https://github.com/Real-Studio-Dev/Real_Engine)** | 🟡 В активной разработке | Собственный 3D-движок на Rust с физикой Jolt, вдохновлённый Source Engine. |
+| **RealSpeak** | 🟢 Ранний доступ | Наша платформа для общения и тестирования сборок. [Присоединиться](https://realspeak.ddns.net/app?invite=P3UQA6HY). |
 
 ---
 
-## 🛠 Технологии студии
+### 🛠 Технологический стек
 
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GameDev](https://img.shields.io/badge/GameDev-9146FF?style=flat-square&logo=unity&logoColor=white)
+`Rust` · `Jolt Physics` · `C++` · `Git` · `GameDev`
 
 ---
 
-> 💡 Хотите первыми протестировать новые фичи Real_Engine? Присоединяйтесь к **[RealSpeak](https://realspeak.ddns.net/app?invite=P3UQA6HY)** — там мы выкладываем ранние сборки для сообщества.
+### 🌐 Связаться с нами
+
+- **Telegram:** [@Real_Studio_Game](https://t.me/Real_Studio_Game) — новости и анонсы.
+- **Discord:** [Сервер студии](https://discord.gg/fZgnsYxZUf) — обсуждения и баг-репорты.
+- **YouTube:** [@Real_Studio_12](https://www.youtube.com/@Real_Studio_12) — дневники разработки.
+- **TikTok:** [@real_studio_](https://tiktok.com/@real_studio_) — короткие демки.
+
+---
+
+> **Real_Studio** — мы делаем движок, в который сами хотим играть.
