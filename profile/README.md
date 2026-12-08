@@ -1,40 +1,32 @@
-<div align="center">
+# Real_Studio
 
-# 🎮 Real_Studio
-
-**Создаём игры и движки. Открыто. На Rust.**
-
-<br>
-
-### ⚙️ Real_Engine
-
-Собственный 3D-движок с физикой Jolt, вдохновлённый Source Engine.
-
-[![Статус](https://img.shields.io/badge/status-active_development-yellow?style=for-the-badge)]()
-[![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)](https://github.com/Real-Studio-Dev/Real_Engine)
-[![Jolt](https://img.shields.io/badge/Jolt_Physics-FF6C37?style=for-the-badge)]()
-
-<br>
-
-[**📂 Перейти к движку**](https://github.com/Real-Studio-Dev/Real_Engine) · [**RealSpeak**](https://realspeak.ddns.net/)
-
-</div>
+**Независимая студия, создающая игры и инструменты для них.**  
+Наш флагман — 3D-движок **Real_Engine** на Rust с физикой Jolt.
 
 ---
 
-### 👋 О студии
+### 🚀 Продукты и проекты
 
-Real_Studio — это команда, которая верит, что лучшие инструменты рождаются в процессе создания игр. Мы разрабатываем **Real_Engine** на Rust, чтобы получить полный контроль над физикой, рендерингом и производительностью. Делимся каждым шагом в наших соцсетях.
+| Проект | Статус | Описание |
+|--------|--------|----------|
+| **[Real_Engine](https://github.com/Real-Studio-Dev/Real_Engine)** | 🟡 В активной разработке | Собственный 3D-движок на Rust с физикой Jolt, вдохновлённый Source Engine. |
+| **[RealSpeak](https://realspeak.ddns.net/)** | 🟢 Ранний доступ | Наша платформа для общения и тестирования сборок. |
 
 ---
 
-### 📡 Каналы разработки
+### 🛠 Технологический стек
 
-<div align="center">
+`Rust` · `Jolt Physics` · `C++` · `Git` · `GameDev`
 
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Real_Studio_Game)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/fZgnsYxZUf)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@Real_Studio_12)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@real_studio_)
+---
 
-</div>
+### 🌐 Связаться с нами
+
+- **Telegram:** [@Real_Studio_Game](https://t.me/Real_Studio_Game) — новости и анонсы.
+- **Discord:** [Сервер студии](https://discord.gg/fZgnsYxZUf) — обсуждения и баг-репорты.
+- **YouTube:** [@Real_Studio_12](https://www.youtube.com/@Real_Studio_12) — дневники разработки.
+- **TikTok:** [@real_studio_](https://tiktok.com/@real_studio_) — короткие демки.
+
+---
+
+> **Real_Studio** — мы делаем движок, в который сами хотим играть.
